@@ -1,6 +1,6 @@
 package My::Module::Meta;
 
-use 5.006001;
+use 5.010001;
 
 use strict;
 use warnings;
@@ -173,7 +173,7 @@ sub recommended_module_versions {
 }
 
 sub requires_perl {
-    return '5.006001';
+    return '5.010001';
 }
 
 sub script_files {

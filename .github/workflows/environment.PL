@@ -79,9 +79,7 @@ sub want_modules {
         or $perl_ver = THIS_PERL;
     foreach (
 	[ qw{ 5.012000  } ],
-	[ qw{ 5.010001 Test::Deep@0.119 Pod::Text@4.14 } ],
-	[ qw{ 5.010000 Test::Deep@0.119 Perl::Critic::Policy@1.142 Pod::Text@4.14 XSLoader@0.10 } ],
-	[ qw{ 5.006001 Test::Deep@0.119 Perl::Critic::Policy@1.142 Pod::Text@4.14 ExtUtils::ParseXS@3.30 XSLoader@0.10 } ],
+	[ qw{ 5.010001 Test::Deep@0.119 Pod::Text@4.14 Test::Fatal@0.017 } ],
     ) {
         my ( $version, @want ) = @{ $_ };
         $perl_ver >= $version
