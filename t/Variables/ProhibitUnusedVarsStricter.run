@@ -748,6 +748,17 @@ say state $bar-- for 0 .. 9;
 
 #-----------------------------------------------------------------------------
 
+## name Multi-argument for()
+## failures 0
+## cut
+
+# NOTE that this is mis-parsed by PPI 1.292, but the test still passes.
+for my ( $x, $y ) ( foo => 42 ) {
+    say "$x => $y";
+}
+
+#-----------------------------------------------------------------------------
+
 # Local Variables:
 #   mode: cperl
 #   cperl-indent-level: 4
